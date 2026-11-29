@@ -8,7 +8,7 @@ export default [
     code: 'gs',
     name: {
       en: 'South Georgia and South Sandwich Islands',
-      ru: 'Южная Георгия и Южные Сандвичевы о-ва'
+      ru: 'Южная Георгия и Южные Сандвичевы острова'
     },
     capital: {
       en: 'Grytviken',
@@ -21,7 +21,7 @@ export default [
     code: 'pn',
     name: {
       en: 'Pitcairn Islands',
-      ru: 'о-ва Питкэрн'
+      ru: 'Острова Питкэрн'
     },
     capital: {
       en: 'Adamstown',
@@ -47,7 +47,7 @@ export default [
     code: 'cc',
     name: {
       en: 'Cocos (Keeling) Islands',
-      ru: 'Кокосовые о-ва'
+      ru: 'Кокосовые острова'
     },
     capital: {
       en: 'West Island',
@@ -73,7 +73,7 @@ export default [
     code: 'cx',
     name: {
       en: 'Christmas Island',
-      ru: 'о-в Рождества'
+      ru: 'Остров Рождества'
     },
     capital: {
       en: 'Flying Fish Cove',
@@ -86,11 +86,11 @@ export default [
     code: 'nf',
     name: {
       en: 'Norfolk Island',
-      ru: 'о-в Норфолк'
+      ru: 'Остров Норфолк'
     },
     capital: {
       en: 'Kingston (Norfolk Island)',
-      ru: 'Кингстон (о-в Норфолк)'
+      ru: 'Кингстон (остров Норфолк)'
     },
     population: 1828,
     level: 1
@@ -125,7 +125,7 @@ export default [
     code: 'fk',
     name: {
       en: 'Falkland Islands',
-      ru: 'Фолклендские о-ва'
+      ru: 'Фолклендские острова'
     },
     capital: {
       en: 'Stanley',
@@ -164,7 +164,7 @@ export default [
     code: 'sh',
     name: {
       en: 'Saint Helena',
-      ru: 'о-в Св. Елены'
+      ru: 'Остров Святой Елены'
     },
     capital: {
       en: 'Jamestown',
@@ -307,7 +307,7 @@ export default [
     code: 'vg',
     name: {
       en: 'British Virgin Islands',
-      ru: 'Виргинские о-ва (Великобритания)'
+      ru: 'Виргинские острова (Великобритания)'
     },
     capital: {
       en: 'Road Town',
@@ -359,7 +359,7 @@ export default [
     code: 'tc',
     name: {
       en: 'Turks and Caicos Islands',
-      ru: 'о-ва Тёркс и Кайкос'
+      ru: 'Острова Тёркс и Кайкос'
     },
     capital: {
       en: 'Cockburn Town',
@@ -411,7 +411,7 @@ export default [
     code: 'fo',
     name: {
       en: 'Faroe Islands',
-      ru: 'Фарерские о-ва'
+      ru: 'Фарерские острова'
     },
     capital: {
       en: 'Tórshavn',
@@ -463,7 +463,7 @@ export default [
     code: 'mp',
     name: {
       en: 'Northern Mariana Islands',
-      ru: 'Северные Марианские о-ва'
+      ru: 'Северные Марианские острова'
     },
     capital: {
       en: 'Saipan',
@@ -476,7 +476,7 @@ export default [
     code: 'mh',
     name: {
       en: 'Marshall Islands',
-      ru: 'Маршалловы Острова'
+      ru: 'Маршалловы острова'
     },
     capital: {
       en: 'Majuro',
@@ -489,7 +489,7 @@ export default [
     code: 'bm',
     name: {
       en: 'Bermuda',
-      ru: 'Бермудские о-ва'
+      ru: 'Бермудские острова'
     },
     capital: {
       en: 'Hamilton',
@@ -502,11 +502,11 @@ export default [
     code: 'ky',
     name: {
       en: 'Cayman Islands',
-      ru: 'Каймановы Острова'
+      ru: 'Каймановы острова'
     },
     capital: {
       en: 'George Town',
-      ru: 'Джорджтаун (Каймановы о-ва)'
+      ru: 'Джорджтаун (Каймановы острова)'
     },
     population: 64174,
     level: 2
@@ -554,7 +554,7 @@ export default [
     code: 'im',
     name: {
       en: 'Isle of Man',
-      ru: 'о-в Мэн'
+      ru: 'Остров Мэн'
     },
     capital: {
       en: 'Douglas',
@@ -593,7 +593,7 @@ export default [
     code: 'sc',
     name: {
       en: 'Seychelles',
-      ru: 'Сейшельские о-ва'
+      ru: 'Сейшельские острова'
     },
     capital: {
       en: 'Victoria',
@@ -632,7 +632,7 @@ export default [
     code: 'vi',
     name: {
       en: 'U.S. Virgin Islands',
-      ru: 'Виргинские о-ва (США)'
+      ru: 'Виргинские острова (США)'
     },
     capital: {
       en: 'Charlotte Amalie',
@@ -1022,7 +1022,7 @@ export default [
     code: 'sb',
     name: {
       en: 'Solomon Islands',
-      ru: 'Соломоновы Острова'
+      ru: 'Соломоновы острова'
     },
     capital: {
       en: 'Honiara',
@@ -1074,7 +1074,7 @@ export default [
     code: 'km',
     name: {
       en: 'Comoros',
-      ru: 'Коморские о-ва'
+      ru: 'Коморские острова'
     },
     capital: {
       en: 'Moroni',

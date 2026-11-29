@@ -103,14 +103,32 @@ const countryRUPatches = new Map([
   ['eh', { capital: 'Эль-Ааюн' }],
   ['io', { capital: 'Диего-Гарсия' }],
   // Ambiguous capitals of the Capital - Country course, named apart
-  ['nf', { capital: 'Кингстон (о-в Норфолк)' }],
-  ['ky', { capital: 'Джорджтаун (Каймановы о-ва)' }],
-  ['cc', { capital: 'Уэст-Айленд' }],
+  ['nf', { capital: 'Кингстон (остров Норфолк)', countryName: 'Остров Норфолк' }],
+  ['ky', { capital: 'Джорджтаун (Каймановы острова)', countryName: 'Каймановы острова' }],
+  ['cc', { capital: 'Уэст-Айленд', countryName: 'Кокосовые острова' }],
   ['mm', { capital: 'Нейпьидо' }],
   ['pm', { capital: 'Сен-Пьер' }],
   ['tv', { capital: 'Фунафути' }],
   ['br', { capital: 'Бразилиа' }],
-  ['cd', { countryName: 'ДР Конго' }]
+  ['cd', { countryName: 'ДР Конго' }],
+  // GeoNames writes the island names inconsistently: "Фарерские о-ва", but "Каймановы
+  // Острова". Spelled out the same way.
+  ['gs', { countryName: 'Южная Георгия и Южные Сандвичевы острова' }],
+  ['pn', { countryName: 'Острова Питкэрн' }],
+  ['cx', { countryName: 'Остров Рождества' }],
+  ['fk', { countryName: 'Фолклендские острова' }],
+  ['sh', { countryName: 'Остров Святой Елены' }],
+  ['vg', { countryName: 'Виргинские острова (Великобритания)' }],
+  ['tc', { countryName: 'Острова Тёркс и Кайкос' }],
+  ['fo', { countryName: 'Фарерские острова' }],
+  ['mp', { countryName: 'Северные Марианские острова' }],
+  ['bm', { countryName: 'Бермудские острова' }],
+  ['im', { countryName: 'Остров Мэн' }],
+  ['sc', { countryName: 'Сейшельские острова' }],
+  ['vi', { countryName: 'Виргинские острова (США)' }],
+  ['mh', { countryName: 'Маршалловы острова' }],
+  ['sb', { countryName: 'Соломоновы острова' }],
+  ['km', { countryName: 'Коморские острова' }]
 ])
 
 const englishRegExp = /[a-zA-Z]/
