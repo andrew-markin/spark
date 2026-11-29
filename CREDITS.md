@@ -70,6 +70,16 @@ Pictogrammers, imported one by one through the `@quasar/extras` npm package.
 - **License:** Pictogrammers Free License, icons under the Apache License 2.0
 - **Usage:** Settings, About and link icons in the menus
 
+### Roboto Font
+
+This project uses the [Roboto](https://fonts.google.com/specimen/Roboto) font by Christian
+Robertson, as the `roboto-font` of the `@quasar/extras` npm package (the latin, latin-ext and
+cyrillic subsets of it).
+
+- **Source:** https://github.com/googlefonts/roboto-2
+- **License:** Apache License 2.0
+- **Usage:** The interface font
+
 ---
 
 _This notice must be retained in all copies or substantial portions of the software and documentation._
