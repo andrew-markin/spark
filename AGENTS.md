@@ -14,12 +14,7 @@ deployed to GitHub Pages at https://spark.mayfleet.com. See README.md for how it
 - Push only when asked. After a push watch the Deploy workflow and check the site; an installed
   PWA picks a new version up on the second launch.
 - Dependabot opens weekly pull requests with updates; the Deploy workflow checks them without
-  deploying. To check one, build its branch (in a worktree with its own `npm ci`) and `main`, split
-  each `dist/assets/index-*.css` into rules with `sed 's/}/}\n/g'` and diff them: the purge keeps a
-  selector once its name appears anywhere in the built scripts, so an update of any package may
-  change what it keeps. With no rule dropped the purge breaks nothing, and the rules added are to
-  be looked at in the templates, like those for `pre` and `sup` that petite-vue-i18n brought with a
-  list of tags. Run `npm run check-styles` only when a rule is dropped or Quasar changes its CSS.
+  deploying.
 - `npm run dataset` refreshes the countries from GeoNames (the username is in `.env`) and the
   flags from the `flag-icons` package into `public/flags`. Look at the diff before committing.
 
@@ -43,15 +38,12 @@ dates here and commit.
 - Flags are plain files in `public/flags`, precached by the service worker with the app, so all
   of them are there offline after the first visit. Don't turn them back into components or
   load them from elsewhere.
-- `plugins/purge-css.js` keeps the stylesheet names, and the service worker checks stylesheets by
-  content (`dontCacheBustURLsMatching` in `vite.config.js`). Renaming purged stylesheets would
-  change the scripts referring to them without changing their names, so the service worker
-  would keep stale ones. Classes Quasar puts together at runtime, like
-  `q-radio__inner--${state}` or `${vertical ? 'items' : 'justify'}-${align}`, are kept by the
-  plugin automatically. A missed one breaks the layout quietly (the logo bolt moved off center
-  once, `justify-center` was dropped), so once a rule is dropped or Quasar changes its CSS,
-  compare the computed styles of every element on every screen, in both themes, with
-  `npm run check-styles`, not by eye.
+- The app ships the whole stylesheet of Quasar, `quasar/src/css/index.sass` in `main.js`: about
+  220 KB against 57 KB with purgecss, removed on 2026-11-29. The purge kept a selector once its
+  name appeared anywhere in the built scripts, so an update of any package could drop a class
+  Quasar puts together at runtime, breaking the layout quietly (the logo bolt moved off center
+  once, `justify-center` was dropped), and every update had to be rechecked for that. With the
+  whole stylesheet there is nothing to check, don't bring a purge back for the size alone.
 - The page background is set on `html` in `index.html`, from the theme saved in the settings
   before the app loads and from Quasar afterwards (`main.js`). `color-scheme` follows the theme as
   well: a `light dark` meta tag makes the default text white on the light theme of a dark system.

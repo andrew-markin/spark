@@ -90,16 +90,10 @@ app, plays a scripted session in headless Google Chrome and encodes the screenca
 `assets/demo-light.webp` and `assets/demo-dark.webp` with ffmpeg. Record them again when the
 interface changes.
 
-The build drops the Quasar styles the app doesn't use with
-[`plugins/purge-css.js`](plugins/purge-css.js), and generates plain launch images for iPhone and iPad
-screens with [`plugins/ios-splash-screens.js`](plugins/ios-splash-screens.js), as iOS ignores the web
-app manifest for them. When Apple releases a device with a new screen size, add it to the list
-there, otherwise the app launches with a white screen on it.
-
-The purge may also drop a class Quasar puts together at runtime, breaking the layout quietly.
-`npm run check-styles` with [`scripts/check-styles.js`](scripts/check-styles.js) compares the computed
-styles of every screen, between the dev server and the build, in headless Google Chrome, on a phone
-and on a desktop, in both themes. Run it after an update of Quasar.
+The build generates plain launch images for iPhone and iPad screens with
+[`plugins/ios-splash-screens.js`](plugins/ios-splash-screens.js), as iOS ignores the web app
+manifest for them. When Apple releases a device with a new screen size, add it to the list there,
+otherwise the app launches with a white screen on it.
 
 ## Deployment
 
