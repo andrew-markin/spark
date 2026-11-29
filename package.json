@@ -15,8 +15,7 @@
     "format": "prettier --write src/",
     "dataset": "node -r dotenv/config dataset.js",
     "test": "vitest run",
-    "demo": "node scripts/demo/record.js",
-    "check-styles": "node scripts/check-styles.js"
+    "demo": "node scripts/demo/record.js"
   },
   "dependencies": {
     "@quasar/extras": "^2.1.0",
