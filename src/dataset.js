@@ -1,7 +1,7 @@
 // Derived from GeoNames data (https://www.geonames.org/)
 // License: Creative Commons Attribution 4.0 (CC BY 4.0)
 // Contains curated corrections for data accuracy
-// Last updated: 2026-11-10
+// Last updated: 2026-11-29
 
 export default [
   {
@@ -89,8 +89,8 @@ export default [
       ru: 'о-в Норфолк'
     },
     capital: {
-      en: 'Kingston',
-      ru: 'Кингстон'
+      en: 'Kingston (Norfolk Island)',
+      ru: 'Кингстон (о-в Норфолк)'
     },
     population: 1828,
     level: 1
@@ -132,6 +132,19 @@ export default [
       ru: 'Порт-Стэнли'
     },
     population: 2638,
+    level: 1
+  },
+  {
+    code: 'io',
+    name: {
+      en: 'British Indian Ocean Territory',
+      ru: 'Британская территория в Индийском океане'
+    },
+    capital: {
+      en: 'Diego Garcia',
+      ru: 'Диего-Гарсия'
+    },
+    population: 4000,
     level: 1
   },
   {
@@ -327,7 +340,7 @@ export default [
       ru: 'Сан-Марино'
     },
     population: 33785,
-    level: 1
+    level: 2
   },
   {
     code: 'mf',
@@ -493,7 +506,7 @@ export default [
     },
     capital: {
       en: 'George Town',
-      ru: 'Джорджтаун'
+      ru: 'Джорджтаун (Каймановы о-ва)'
     },
     population: 64174,
     level: 2
@@ -652,7 +665,7 @@ export default [
       ru: 'Сент-Джоржес'
     },
     population: 111454,
-    level: 2
+    level: 3
   },
   {
     code: 'fm',
@@ -756,6 +769,19 @@ export default [
       ru: 'Сан-Томе'
     },
     population: 197700,
+    level: 3
+  },
+  {
+    code: 'eh',
+    name: {
+      en: 'Western Sahara',
+      ru: 'Западная Сахара'
+    },
+    capital: {
+      en: 'El-Aaiun',
+      ru: 'Эль-Ааюн'
+    },
+    population: 273008,
     level: 3
   },
   {
@@ -964,7 +990,7 @@ export default [
       ru: 'Люксембург'
     },
     population: 607728,
-    level: 3
+    level: 4
   },
   {
     code: 'me',
@@ -977,7 +1003,7 @@ export default [
       ru: 'Подгорица'
     },
     population: 622345,
-    level: 3
+    level: 4
   },
   {
     code: 'mo',
@@ -1289,7 +1315,7 @@ export default [
       ru: 'Габороне'
     },
     population: 2254126,
-    level: 4
+    level: 5
   },
   {
     code: 'gm',
@@ -1302,7 +1328,7 @@ export default [
       ru: 'Банжул'
     },
     population: 2280102,
-    level: 4
+    level: 5
   },
   {
     code: 'na',
@@ -1614,7 +1640,20 @@ export default [
       ru: 'Осло'
     },
     population: 5314336,
-    level: 5
+    level: 6
+  },
+  {
+    code: 'ps',
+    name: {
+      en: 'Palestinian Territory',
+      ru: 'Палестина'
+    },
+    capital: {
+      en: 'Ramallah',
+      ru: 'Рамалла'
+    },
+    population: 5413596,
+    level: 6
   },
   {
     code: 'sk',
@@ -1627,7 +1666,7 @@ export default [
       ru: 'Братислава'
     },
     population: 5447011,
-    level: 5
+    level: 6
   },
   {
     code: 'fi',
@@ -1926,7 +1965,7 @@ export default [
       ru: 'Минск'
     },
     population: 9485386,
-    level: 6
+    level: 7
   },
   {
     code: 'hn',
@@ -1939,7 +1978,7 @@ export default [
       ru: 'Тегусигальпа'
     },
     population: 9587522,
-    level: 6
+    level: 7
   },
   {
     code: 'ae',
@@ -1952,7 +1991,7 @@ export default [
       ru: 'Абу-Даби'
     },
     population: 9630959,
-    level: 6
+    level: 7
   },
   {
     code: 'hu',
@@ -1978,6 +2017,19 @@ export default [
       ru: 'Амман'
     },
     population: 9956011,
+    level: 7
+  },
+  {
+    code: 'il',
+    name: {
+      en: 'Israel',
+      ru: 'Израиль'
+    },
+    capital: {
+      en: 'Tel Aviv',
+      ru: 'Тель-Авив'
+    },
+    population: 10122800,
     level: 7
   },
   {
@@ -2238,7 +2290,7 @@ export default [
       ru: 'Хараре'
     },
     population: 16868409,
-    level: 7
+    level: 8
   },
   {
     code: 'sy',
@@ -2251,7 +2303,7 @@ export default [
       ru: 'Дамаск'
     },
     population: 16906283,
-    level: 7
+    level: 8
   },
   {
     code: 'ec',
@@ -2264,7 +2316,7 @@ export default [
       ru: 'Кито'
     },
     population: 17084357,
-    level: 7
+    level: 8
   },
   {
     code: 'nl',
@@ -2277,7 +2329,7 @@ export default [
       ru: 'Амстердам'
     },
     population: 17231017,
-    level: 7
+    level: 8
   },
   {
     code: 'gt',
@@ -2563,7 +2615,7 @@ export default [
       ru: 'Луанда'
     },
     population: 30809762,
-    level: 8
+    level: 9
   },
   {
     code: 'my',
@@ -2576,7 +2628,7 @@ export default [
       ru: 'Куала-Лумпур'
     },
     population: 31528585,
-    level: 8
+    level: 9
   },
   {
     code: 'pe',
@@ -2589,7 +2641,7 @@ export default [
       ru: 'Лима'
     },
     population: 31989256,
-    level: 8
+    level: 9
   },
   {
     code: 'uz',
@@ -2602,7 +2654,7 @@ export default [
       ru: 'Ташкент'
     },
     population: 32955400,
-    level: 8
+    level: 9
   },
   {
     code: 'sa',
@@ -2888,7 +2940,7 @@ export default [
       ru: 'Бангкок'
     },
     population: 69428524,
-    level: 9
+    level: 10
   },
   {
     code: 'ir',
@@ -2901,7 +2953,7 @@ export default [
       ru: 'Тегеран'
     },
     population: 81800269,
-    level: 9
+    level: 10
   },
   {
     code: 'tr',
@@ -2914,7 +2966,7 @@ export default [
       ru: 'Анкара'
     },
     population: 82319724,
-    level: 9
+    level: 10
   },
   {
     code: 'de',
@@ -2927,7 +2979,7 @@ export default [
       ru: 'Берлин'
     },
     population: 82927922,
-    level: 9
+    level: 10
   },
   {
     code: 'cd',

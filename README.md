@@ -8,7 +8,7 @@
   <img align="right" src="assets/demo-light.webp" width="420" alt="Spark on a phone: flags are shown, the answers revealed and graded as known or not, then the language is switched to Russian in the settings and the same course goes on">
 </picture>
 
-Geography trainer. A progressive web app that drills the capitals and flags of 241 countries and
+Geography trainer. A progressive web app that drills the capitals and flags of 245 countries and
 territories, starting with the best known ones, and keeps asking what you don't know yet until you
 do.
 
@@ -71,7 +71,7 @@ updates [`CREDITS.md`](CREDITS.md). Look at the diff before committing.
 
 ## Development
 
-Requires Node.js 20.19+ or 22.12+.
+Requires Node.js 22.18+ or 24.11+.
 
 ```sh
 npm install
