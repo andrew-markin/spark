@@ -1,5 +1,5 @@
-import '@quasar/extras/roboto-font/roboto-font.css'
 import 'quasar/src/css/index.sass'
+import '@/style/roboto.css'
 import '@/style/main.css'
 
 import { createPinia } from 'pinia'
