@@ -44,7 +44,7 @@ export default defineConfig({
         name: 'Spark',
         short_name: 'Spark',
         description:
-          'Lightweight brain training app designed to boost your memory and cognitive skills',
+          'Geography trainer: learn the capitals and flags of every country and territory, offline too',
         theme_color: background,
         background_color: background,
         orientation: 'portrait-primary',
