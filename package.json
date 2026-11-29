@@ -9,9 +9,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "lint": "run-s lint:*",
-    "lint:oxlint": "oxlint . --fix",
-    "lint:eslint": "eslint . --fix --cache",
+    "lint": "oxlint . --fix && eslint . --fix --cache",
     "format": "prettier --write src/",
     "dataset": "node -r dotenv/config dataset.js",
     "test": "vitest run",
@@ -39,7 +37,6 @@
     "eslint-plugin-vue": "~10.12.1",
     "flag-icons": "^7.6.0",
     "globals": "^17.14.0",
-    "npm-run-all2": "^9.1.0",
     "oxlint": "~1.94.0",
     "prettier": "^3.10.1",
     "sass-embedded": "^1.108.2",
@@ -48,6 +45,6 @@
     "vitest": "^5.1.1"
   },
   "engines": {
-    "node": ">=22.12.0"
+    "node": "^22.18.0 || >=24.11.0"
   }
 }
