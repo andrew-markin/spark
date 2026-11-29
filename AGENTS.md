@@ -12,7 +12,8 @@ deployed to GitHub Pages at https://spark.mayfleet.com. See README.md for how it
 - Before committing run `npm run lint`, `npm test` and `npm run build`. Look at visible changes in
   the browser, at a phone width and in both themes too.
 - Push only when asked. After a push watch the Deploy workflow and check the site; an installed
-  PWA picks a new version up on the second launch.
+  PWA picks a new version up on the next launch, or right away with a reload when a page of the
+  old one fails to load (see the end of `src/router/index.js`).
 - Dependabot opens weekly pull requests with updates; the Deploy workflow checks them without
   deploying.
 - `npm run dataset` refreshes the countries from GeoNames (the username is in `.env`) and the
