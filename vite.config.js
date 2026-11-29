@@ -24,7 +24,9 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       injectRegister: 'inline',
-      includeAssets: ['favicon.svg', 'favicon.png', 'robots.txt'],
+      // robots.txt is matched by no glob pattern, the rest of the files are cached by the
+      // patterns below
+      includeAssets: ['robots.txt'],
       workbox: {
         // The plugin enables these for autoUpdate only with its own registration
         // script, not with the inline one, so new versions would wait for all tabs to close
